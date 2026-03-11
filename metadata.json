@@ -1,0 +1,8 @@
+{
+  "name": "CA Connect - Pores Fernando & Co",
+  "description": "A comprehensive financial management app for clients of Pores Fernando & Co, featuring document management, service requests, and subscription tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
